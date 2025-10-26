@@ -1,0 +1,123 @@
+Windows PowerShell
+Copyright (C) Microsoft Corporation. All rights reserved.
+
+Install the latest PowerShell for new features and improvements! https://aka.ms/PSWindows
+
+PS C:\Users\syedh\Desktop\Project\Single components\HDPE\ns,nr\25> julia
+               _
+   _       _ _(_)_     |  Documentation: https://docs.julialang.org
+  (_)     | (_) (_)    |
+   _ _   _| |_  __ _   |  Type "?" for help, "]?" for Pkg help.
+  | | | | | | |/ _` |  |
+  | | |_| | | | (_| |  |  Version 1.6.7 (2022-07-19)
+ _/ |\__'_|_|_|\__'_|  |  Official https://julialang.org/ release
+|__/                   |
+
+julia> include("start.jl")
+  Activating environment at `C:\Users\syedh\Desktop\Project\Single components\HDPE\ns,nr\25\Project.toml`
+      Status `C:\Users\syedh\Desktop\Project\Single components\HDPE\ns,nr\25\Project.toml`
+  [fbb218c0] BSON v0.3.9
+  [6e4b80f9] BenchmarkTools v1.6.0
+  [41bf760c] DiffEqSensitivity v6.79.0
+  [0c46a032] DifferentialEquations v7.7.0
+  [7da242da] Enzyme v0.10.9
+  [587475ba] Flux v0.13.13
+  [f6369f11] ForwardDiff v0.10.38
+  [63c18a36] KernelAbstractions v0.9.34
+  [1dea7af3] OrdinaryDiffEq v6.51.2
+  [91a5bcdd] Plots v1.40.9
+  [49802e3a] ProgressBars v1.5.1
+  [37e2e3b7] ReverseDiff v1.15.3
+  [c3572dad] Sundials v4.20.1
+  [ddb6d928] YAML v0.4.12
+  [e88e6eb3] Zygote v0.6.75
+  [9abbd945] Profile
+[ Info: Using manually specified datasets
+Data split:
+- Training indices: 7 experiments (Actual Exp Nums: [2, 3, 4, 5, 6, 7, 9])
+- Validation indices: 2 experiments (Actual Exp Nums: [1, 8])
+- Test indices: 0 experiments (Actual Exp Nums: [])
+[ Info: Configured for a single-component system. Ignoring comp.txt.
+[ Info: Loading experiment data in parallel...
+Single-component data loaded successfully for 9 experiments.
+ 94.067586 seconds (186.21 M allocations: 11.718 GiB, 3.65% gc time, 75.87% compilation time)
+[ Info: No checkpoint found. Starting fresh training.
+Loss train: 3.64e-02 val: 2.78e-02 grad: 2.30e+01 lr: 1.0e-05 100.0%┣█████████████████████████████┫ 2.5k/2.5k [01:14:55<00:00, 2s/it]
+
+No test data to evaluate.
+
+=== Dataset Summary ===
+Total experiments in l_exp: 9
+Total experiments available after exclusions: 9
+  - Training: 7 (Experiments: [2, 3, 4, 5, 6, 7, 9])
+  - Validation: 2 (Experiments: [1, 8])
+  - Test: 0 (Experiments: [])
+
+Plotting final predictions for a sample of 5 experiments (Indices: Any[6, 5, 9, 1, 8])
+WARNING: redefinition of constant exclude_exp_numbers. This may fail, cause incorrect answers, or produce other errors.
+[ Info: Using manually specified datasets
+Data split:
+- Training indices: 7 experiments (Actual Exp Nums: [2, 3, 4, 5, 6, 7, 9])
+- Validation indices: 2 experiments (Actual Exp Nums: [1, 8])
+- Test indices: 0 experiments (Actual Exp Nums: [])
+[ Info: Configured for a single-component system. Ignoring comp.txt.
+[ Info: Loading experiment data in parallel...
+Single-component data loaded successfully for 9 experiments.
+ 15.429697 seconds (76.21 M allocations: 4.584 GiB, 5.20% gc time, 99.98% compilation time)
+[ Info: Dataset report created at ./results/25/figs\dataset_report.txt
+Loading historical checkpoints for plotting...
+Using 5 checkpoints for historical plots
+Historical prediction plots saved to ./results/25/figs/conditions/
+Plotting per-experiment loss trajectories...
+Loss trajectories saved to ./results/25/figs/loss_trends_per_experiment.png
+Final losses and conditions exported to ./results/25/figs\final_losses_conditions.csv
+results after pruning
+Loss train: -1.44 val: -1.56 p_cutoff: 0.00e+00
+ species (column) reaction (row)
+w_in | Ea | b | n_ocen | lnA | w_out
+9×16 Matrix{Float64}:
+  0.49  0.06  0.02  0.0   0.0   0.0  211.94  0.18  0.02  28.03  -0.49  -0.06  -0.02   0.02   0.22  0.33
+ -0.0   0.0   0.0   0.0   0.75  0.0  211.78  0.21  0.01  28.44   0.0   -0.0    0.06   0.06  -0.75  0.63
+  0.01  0.05  0.04  0.3   0.0   0.0  209.22  0.19  0.01  27.92  -0.01  -0.05  -0.04  -0.3    0.27  0.14
+ -0.0   0.13  0.0   0.08  0.04  0.0  216.4   0.15  0.05  27.53   0.0   -0.13   0.01  -0.08  -0.04  0.25
+ -0.0   0.0   0.0   0.0   0.11  0.0  236.53  0.06  0.11  21.88   0.0    0.03   0.04  -0.0   -0.11  0.05
+ -0.0   0.0   0.0   0.0   0.77  0.0  215.29  0.22  0.01  28.98   0.0   -0.0    0.07   0.06  -0.77  0.64
+ -0.0   0.03  0.0   0.0   0.47  0.0  217.92  0.19  0.0   27.88   0.0   -0.03   0.04   0.01  -0.47  0.46
+ -0.0   0.0   0.01  0.0   0.09  0.0  237.46  0.06  0.1   21.47   0.0    0.02  -0.01   0.04  -0.09  0.04
+  0.72  0.0   0.03  0.0   0.0   0.0  213.48  0.23  0.02  29.14  -0.72   0.05  -0.03   0.0    0.3   0.4
+
+
+
+=== Final Evaluation on Test Set ===
+
+Average Test Loss: NaN ± NaN
+
+==================================================
+CRNN TRAINING LOSS STATISTICS
+==================================================
+Experiment: 25
+Total iterations: 2500
+
+OVERALL STATISTICS:
+Average Training Loss: 6.626478e-02 (± 5.202686e-02)
+Average Validation Loss: 6.192664e-02 (± 5.050015e-02)
+Minimum Training Loss: 3.556575e-02
+Minimum Validation Loss: 1.908012e-02
+Maximum Training Loss: 1.369359e+00
+Maximum Validation Loss: 7.618812e-01
+
+LAST 100 ITERATIONS:
+Average Training Loss: 5.816462e-02
+Average Validation Loss: 5.473175e-02
+Minimum Training Loss: 3.620606e-02
+Minimum Validation Loss: 2.217602e-02
+
+PER-EXPERIMENT LOSS STATISTICS:
+--------------------------------------------------
+Found loss data for 9/9 experiments
+Average final loss across all experiments: 3.449693e-02 (± 2.217472e-02)
+Min final loss: 1.822582e-02, Max final loss: 9.144733e-02
+==================================================
+Note: Run src/pruning.jl for more detailed analysis and visualizations
+
+julia>

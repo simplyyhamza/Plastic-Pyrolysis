@@ -1,0 +1,9 @@
+EXPERIMENT SPLITS
+Training (n=7): [2, 3, 4, 5, 6, 7, 9]
+Validation (n=2): [1, 8] 
+Test (n=0): []
+
+EXPERIMENTAL CONDITIONS
+Temperature range: 300.0K - 733.0K
+Heating rates: 3.0 - 460.0 K/min
+Oxygen levels: 9.999999899999976e-7 - 21.00000078999999 %

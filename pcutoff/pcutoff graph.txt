@@ -1,0 +1,43 @@
+import matplotlib.pyplot as plt
+import numpy as np
+
+# Dummy data for demonstration
+thresholds = [0.01, 0.02, 0.03, 0.1, 0.2, 0.3, 0.7, 1]
+loss_train = [0.036307805, 0.037153523, 0.28840315, 0.363078055, 0.371535229, 0.363078055, 1, 1]
+loss_val = [0.033884416, 0.034673685, 0.331131121, 0.416869383, 0.416869383, 0.407380278, 1, 1]
+
+# Create figure with publication-quality settings
+fig, ax = plt.subplots(figsize=(6, 4), dpi=150)
+
+# Plot the data
+ax.plot(thresholds, loss_train, marker='o', linestyle='-', linewidth=2,
+        markersize=6, color='#A352AD', label='loss train')
+ax.plot(thresholds, loss_val, marker='^', linestyle='-', linewidth=2,
+        markersize=6, color='#5CAD52', label='loss val')
+
+# Customize the plot
+ax.set_xlabel('Threshold', fontsize=12, fontweight='normal')
+ax.set_ylabel('MAE Loss', fontsize=12, fontweight='normal')
+ax.set_xlim(0, 1)
+ax.set_ylim(0, 1)
+
+# Add a title
+ax.set_title('(e) HDPE', fontsize=14, fontweight='normal')
+
+# Add grid for better readability
+ax.grid(True, alpha=0.3, linestyle='--', linewidth=0.5)
+
+# Customize legend
+ax.legend(loc='upper left', fontsize=10, framealpha=0.9)
+
+# Customize tick parameters
+ax.tick_params(axis='both', which='major', labelsize=10)
+
+# Adjust layout to prevent label cutoff
+plt.tight_layout()
+
+# Save the figure
+plt.savefig('loss_threshold_plot.png', dpi=300, bbox_inches='tight')
+plt.savefig('loss_threshold_plot.pdf', bbox_inches='tight')
+
+plt.show()

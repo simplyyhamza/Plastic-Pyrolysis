@@ -1,0 +1,28 @@
+expr_name: 25
+is_restart: true
+ns: 6
+nr: 9
+
+lb: 1.e-8
+n_epoch: 2500
+n_plot: 3000
+n_checkpoint: 100
+grad_max: 1.e2
+maxiters: 1.e6
+
+lr_max: 5.e-3
+lr_min: 1.e-5
+lr_decay: 0.2
+lr_decay_step: 500
+w_decay: 1.e-8
+
+# Dataset splitting configuration
+# Set to true to use manually specified test_datasets and val_datasets
+# Set to false to use automatic random splitting
+manual_split: true
+# Specify experiment numbers to use for test set (e.g. [5, 10, 15])
+test_datasets: []
+# Specify experiment numbers to use for validation set
+val_datasets: [1, 8]
+# Specify experiment numbers to completely exclude from all sets (train, val, test)
+exclude_datasets: []
